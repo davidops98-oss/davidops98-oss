@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ContaSV | Sistema contable para empresa privada</title>
+    <meta
+        name="description"
+        content="Sistema contable para empresa privada en El Salvador con catálogo de cuentas, libro diario, mayor, balanza, IVA, inventario, activos, planilla y cierres."
+    >
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=Sora:wght@500;600;700;800&display=swap"
+        rel="stylesheet"
+    >
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="app-shell">
+        <aside class="sidebar" id="sidebar">
+            <div class="brand-block">
+                <div class="brand-mark">CS</div>
+                <div>
+                    <p class="eyebrow">Sistema contable</p>
+                    <h1>ContaSV</h1>
+                    <p class="brand-copy">Modelo operativo para empresa privada en El Salvador</p>
+                </div>
+            </div>
+
+            <button class="sidebar-toggle" id="sidebarToggle" type="button">Menú</button>
+
+            <nav class="sidebar-nav" id="sidebarNav" aria-label="Secciones del sistema">
+                <a href="#" class="nav-link active" data-section="dashboard">Resumen</a>
+                <a href="#" class="nav-link" data-section="empresa">Empresa</a>
+                <a href="#" class="nav-link" data-section="marco">Marco normativo</a>
+                <a href="#" class="nav-link" data-section="catalogo">Catálogo</a>
+                <a href="#" class="nav-link" data-section="diario">Libro diario</a>
+                <a href="#" class="nav-link" data-section="mayor">Libro mayor</a>
+                <a href="#" class="nav-link" data-section="balanza">Balanza</a>
+                <a href="#" class="nav-link" data-section="estados">Estados</a>
+                <a href="#" class="nav-link" data-section="inventario">Inventario</a>
+                <a href="#" class="nav-link" data-section="activos">Activo fijo</a>
+                <a href="#" class="nav-link" data-section="cxc">CxC</a>
+                <a href="#" class="nav-link" data-section="cxp">CxP</a>
+                <a href="#" class="nav-link" data-section="bancos">Bancos</a>
+                <a href="#" class="nav-link" data-section="iva">IVA</a>
+                <a href="#" class="nav-link" data-section="planilla">Planilla</a>
+                <a href="#" class="nav-link" data-section="controles">Controles</a>
+                <a href="#" class="nav-link" data-section="cierre">Cierre</a>
+                <a href="#" class="nav-link" data-section="anexos">Anexos</a>
+            </nav>
+
+            <div class="sidebar-footer">
+                <p>NIIF para PYMES · Devengo · US$</p>
+                <small>Incluye catálogos, auxiliares, cierres y formatos de control.</small>
+            </div>
+        </aside>
+
+        <main class="main-panel">
+            <header class="topbar">
+                <div>
+                    <button class="mobile-menu" id="mobileMenu" type="button">Secciones</button>
+                    <p class="eyebrow">Plataforma local</p>
+                    <h2 id="pageTitle">Resumen ejecutivo</h2>
+                </div>
+
+                <div class="topbar-actions">
+                    <span class="status-pill" id="companyBadge">Sin empresa configurada</span>
+                    <button class="ghost-btn" id="btnLoadDemo" type="button">Cargar demo</button>
+                    <button class="ghost-btn" id="btnExport" type="button">Exportar</button>
+                    <button class="ghost-btn" id="btnImport" type="button">Importar</button>
+                    <input id="importFile" type="file" accept=".json" hidden>
+                </div>
+            </header>
+
+            <section class="page-view" id="appView" aria-live="polite"></section>
+        </main>
+    </div>
+
+    <div class="toast-stack" id="toastContainer" aria-live="polite" aria-atomic="true"></div>
+
+    <script src="app.js"></script>
+</body>
+</html>
